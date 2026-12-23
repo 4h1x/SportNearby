@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/PageColumn">
+
+    <TextView
+        android:id="@+id/back"
+        style="@style/PageLink"
+        android:text="@string/back" />
+
+    <TextView
+        android:id="@+id/pageTitle"
+        style="@style/PageTitle"
+        android:text="@string/booking_title" />
+</LinearLayout>

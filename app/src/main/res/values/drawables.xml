@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The banner is fixed even when the trainer changes their profile photo. -->
+    <item type="drawable" name="fig_banner">@drawable/fig_alex</item>
+</resources>

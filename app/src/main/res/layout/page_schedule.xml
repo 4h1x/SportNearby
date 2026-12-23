@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/PageColumn">
+
+    <TextView
+        android:id="@+id/pageTitle"
+        style="@style/PageTitle"
+        android:text="@string/my_trainings" />
+
+    <LinearLayout
+        android:id="@+id/calendar"
+        style="@style/PageColumn" />
+
+    <LinearLayout
+        style="@style/PageRow"
+        android:layout_marginTop="12dp">
+
+        <TextView
+            android:id="@+id/upcoming"
+            style="@style/PageAction"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:textSize="13sp"
+            android:text="@string/upcoming" />
+
+        <TextView
+            android:id="@+id/history"
+            style="@style/PageAction"
+            android:layout_width="0dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:textSize="13sp"
+            android:text="@string/history" />
+    </LinearLayout>
+</LinearLayout>

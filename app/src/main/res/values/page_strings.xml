@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="greeting">Привет, %1$s!</string>
+    <string name="city">Москва</string>
+    <string name="goal_subtitle">Двигаемся к цели?</string>
+    <string name="home_search">Найти тренера или вид спорта</string>
+    <string name="query_hint">Фитнес, тренер, направление</string>
+    <string name="venue_hint">Название, район или спорт</string>
+    <string name="trainer_search">Найти тренера</string>
+    <string name="on_map">Показать на карте</string>
+    <string name="venues">Спортивные площадки</string>
+    <string name="map_title">Карта</string>
+    <string name="expand_map">На весь экран  ↗</string>
+    <string name="my_trainings">Мои тренировки</string>
+    <string name="schedule">Расписание</string>
+    <string name="profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="training_requests">Заявки на тренировку</string>
+    <string name="venue_requests">Бронирования</string>
+    <string name="training_time">Дата и время занятия · Москва</string>
+    <string name="booking_title">Запись на тренировку</string>
+    <string name="booking_status">Статус заявки</string>
+    <string name="my_training">Моя тренировка</string>
+    <string name="to_profile">‹ Профиль</string>
+    <string name="to_schedule">‹ Расписание</string>
+    <string name="back">‹ Назад</string>
+    <string name="upcoming">Предстоящие</string>
+    <string name="history">История</string>
+    <string name="day_hours">"%1$s    %2$s"</string>
+    <string name="document_date">%1$s · %2$s</string>
+    <string name="document_page">%1$d / %2$d</string>
+    <string name="pin_wait">Повторите через %1$d с</string>
+    <string name="map_credit" translatable="false">© OpenStreetMap contributors</string>
+    <string name="map_loading">Загружаем карту… Если она недоступна, откройте Google Карты.</string>
+    <string name="map_hint">Ориентир · %1$s. Удерживайте палец на карте, чтобы поставить свою точку.</string>
+    <string name="map_move">Долгое нажатие перемещает метку. Сохраните точку для своего аккаунта.</string>
+    <string name="manage_booking">Управлять записью</string>
+    <string name="move_booking">Перенести тренировку</string>
+    <string name="repeat_booking">Повторить тренировку</string>
+    <string name="cancel_booking">Отменить запись</string>
+    <string name="remove_training">Убрать из расписания</string>
+    <string name="approve_booking">Подтвердить</string>
+    <string name="decline_booking">Отклонить</string>
+    <string name="decline_request">Отклонить заявку</string>
+    <string name="respond_to_booking">Ответить на заявку</string>
+</resources>

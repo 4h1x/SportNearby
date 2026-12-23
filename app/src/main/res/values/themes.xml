@@ -1,0 +1,58 @@
+<resources>
+    <style name="Base.Theme.SportNearby" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <attr name="sportAccent" format="color"/>
+    <attr name="sportButton" format="color"/>
+    <attr name="sportOnButton" format="color"/>
+    <attr name="sportBackground" format="color"/>
+    <attr name="sportSurface" format="color"/>
+    <attr name="sportSelected" format="color"/>
+    <attr name="sportInk" format="color"/>
+    <attr name="sportMuted" format="color"/>
+    <attr name="sportBorder" format="color"/>
+
+    <style name="Theme.SportNearby" parent="Base.Theme.SportNearby">
+        <item name="sportAccent">@color/blue_primary</item>
+        <item name="sportButton">@color/sn_button</item>
+        <item name="sportOnButton">@color/sn_on_blue</item>
+        <item name="sportBackground">@color/sn_bg</item>
+        <item name="sportSurface">@color/sn_surface</item>
+        <item name="sportSelected">@color/sn_selected</item>
+        <item name="sportInk">@color/sn_ink</item>
+        <item name="sportMuted">@color/text_secondary</item>
+        <item name="sportBorder">@color/sn_border</item>
+        <item name="android:windowBackground">?attr/sportBackground</item>
+        <item name="android:statusBarColor">?attr/sportBackground</item>
+        <item name="android:navigationBarColor">?attr/sportSurface</item>
+        <item name="colorPrimary">?attr/sportButton</item>
+        <item name="colorOnPrimary">?attr/sportOnButton</item>
+        <item name="colorPrimaryContainer">?attr/sportSelected</item>
+        <item name="colorOnPrimaryContainer">?attr/sportInk</item>
+        <item name="colorControlActivated">?attr/sportAccent</item>
+        <item name="colorSecondary">?attr/sportAccent</item>
+        <item name="colorSurface">?attr/sportSurface</item>
+        <item name="colorOnSurface">?attr/sportInk</item>
+        <item name="android:windowAnimationStyle">@style/SportWindowMotion</item>
+    </style>
+
+    <style name="Theme.SportNearby.Orange" parent="Theme.SportNearby">
+        <item name="sportAccent">#B64200</item>
+        <item name="sportButton">#C94A04</item>
+        <item name="sportOnButton">#FFFFFF</item>
+        <item name="sportBackground">#FFF8F2</item>
+        <item name="sportSurface">#FFFFFF</item>
+        <item name="sportSelected">#FFE7D5</item>
+        <item name="sportInk">#30231C</item>
+        <item name="sportMuted">#746154</item>
+        <item name="sportBorder">#F2DFD1</item>
+    </style>
+
+    <style name="SportWindowMotion" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/sport_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/sport_recede</item>
+        <item name="android:activityCloseEnterAnimation">@anim/sport_return</item>
+        <item name="android:activityCloseExitAnimation">@anim/sport_exit</item>
+    </style>
+</resources>

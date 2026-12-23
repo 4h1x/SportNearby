@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/PageColumn">
+
+    <TextView
+        android:id="@+id/pageTitle"
+        style="@style/PageTitle"
+        android:text="@string/training_requests" />
+
+    <TextView
+        style="@style/PageText"
+        android:text="@string/training_time" />
+
+    <LinearLayout
+        android:id="@+id/requestTime"
+        style="@style/PageRow"
+        android:layout_marginTop="12dp" />
+
+    <LinearLayout
+        android:id="@+id/requestState"
+        style="@style/PageRow"
+        android:layout_marginTop="12dp" />
+</LinearLayout>

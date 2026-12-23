@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/PageColumn">
+
+    <TextView
+        android:id="@+id/back"
+        style="@style/PageLink"
+        android:text="@string/to_profile" />
+
+    <TextView
+        android:id="@+id/pageTitle"
+        style="@style/PageTitle"
+        android:text="@string/settings" />
+
+    <include android:id="@+id/workingProfile" layout="@layout/item_menu" />
+    <include android:id="@+id/editProfile" layout="@layout/item_menu" />
+    <include android:id="@+id/documents" layout="@layout/item_menu" />
+    <include android:id="@+id/hours" layout="@layout/item_menu" />
+    <include android:id="@+id/security" layout="@layout/item_menu" />
+    <include android:id="@+id/design" layout="@layout/item_menu" />
+    <include android:id="@+id/notifications" layout="@layout/item_menu" />
+</LinearLayout>

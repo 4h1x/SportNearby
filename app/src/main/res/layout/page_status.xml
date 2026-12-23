@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/PageColumn">
+
+    <TextView
+        android:id="@+id/back"
+        style="@style/PageLink"
+        android:text="@string/to_schedule" />
+
+    <TextView
+        android:id="@+id/pageTitle"
+        style="@style/PageTitle"
+        android:text="@string/booking_status" />
+
+    <LinearLayout
+        android:id="@+id/bookingCard"
+        style="@style/PageColumn"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/panel_background"
+        android:padding="16dp" />
+
+    <TextView
+        android:id="@+id/manageBooking"
+        style="@style/PageAction"
+        android:layout_width="match_parent"
+        android:layout_marginTop="16dp"
+        android:minHeight="52dp"
+        android:text="@string/manage_booking"
+        android:textColor="?attr/sportOnButton"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <LinearLayout
+        android:id="@+id/bookingDecisions"
+        style="@style/PageRow"
+        android:layout_marginTop="16dp"
+        android:baselineAligned="false"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/declineBooking"
+            style="@style/PageAction"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="52dp"
+            android:text="@string/decline_booking" />
+
+        <TextView
+            android:id="@+id/approveBooking"
+            style="@style/PageAction"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:minHeight="52dp"
+            android:text="@string/approve_booking"
+            android:textColor="?attr/sportOnButton" />
+    </LinearLayout>
+</LinearLayout>

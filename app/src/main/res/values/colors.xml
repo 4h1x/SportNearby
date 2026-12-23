@@ -1,0 +1,11 @@
+<resources>
+    <color name="sn_ink">#182239</color>
+    <color name="blue_primary">#365BD6</color>
+    <color name="text_secondary">#586680</color>
+    <color name="sn_border">#E5E9F2</color>
+    <color name="sn_selected">#EDF1FF</color>
+    <color name="sn_bg">#F5F7FB</color>
+    <color name="sn_surface">#FFFFFF</color>
+    <color name="sn_on_blue">#FFFFFF</color>
+    <color name="sn_button">#365BD6</color>
+</resources>

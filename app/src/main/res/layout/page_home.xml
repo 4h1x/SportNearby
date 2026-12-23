@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/PageColumn"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        style="@style/PageText"
+        android:text="@string/city" />
+
+    <LinearLayout
+        android:id="@+id/homeHeader"
+        android:baselineAligned="false"
+        style="@style/PageRow">
+
+        <LinearLayout
+            style="@style/PageColumn"
+            android:layout_width="0dp"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/greeting"
+                style="@style/PageTitle"
+                android:textSize="24sp"
+                tools:text="Привет, Саша!" />
+
+            <TextView
+                style="@style/PageText"
+                android:text="@string/goal_subtitle"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/homeSearch"
+        style="@style/SearchField"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:focusable="true"
+        android:hint="@string/home_search" />
+</LinearLayout>
