@@ -1,0 +1,35 @@
+# Android Studio and local build outputs
+.idea/
+*.iml
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.apks
+*.hprof
+.DS_Store
+
+# Device paths, credentials, signing files and local user data
+local.properties
+keystore.properties
+key.properties
+secrets.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+google-services.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+
+# Archived design drafts, unused by the app
+/design-reference/
